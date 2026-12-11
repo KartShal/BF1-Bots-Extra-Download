@@ -58,3 +58,7 @@ Press **Remove mod** in the window, or run `UNINSTALL.bat`. Do not delete the `M
 - To report a problem, [open an issue](https://github.com/KartShal/BF1-Bots-Extra-Download/issues): map, mode, what was ticked, when it broke. **Never attach `config.txt`.**
 
 More details about every option are in `README_EN.txt` and `README_ES.txt` inside the zip.
+
+## Credits
+
+Made by KartShal together with [Claude](https://claude.com/claude-code), an AI by Anthropic. In-game testing by KartShal.
