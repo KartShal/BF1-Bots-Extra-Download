@@ -11,7 +11,7 @@ This is a test release: tried on one computer, mostly on Sinai Desert, Conquest.
 - Unlimited reserve ammo, or grenades and gadgets that refill on a timer
 - More tanks, planes and horses on Sinai Desert (Conquest)
 - More elite kits, elite classes in the deploy screen, optional x2 elite armor
-- Faster respawn, higher score limit (x2 / x3 / x5)
+- Faster respawn, shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Weapon settings: magazine, rate of fire, reload, recoil, spread and more
 - Own settings for each map and mode
 - Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included)
