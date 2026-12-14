@@ -4,34 +4,41 @@ A free add-on for the **Battlefield 1 offline bot mod**. It adds a settings wind
 
 **[Download BF1-Bots-Extra.zip](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/latest)** (open "Assets" and click the zip, not "Source code")
 
-This is a test release: tried on one computer, mostly on Sinai Desert, Conquest.
+This is a test release: tried on two computers, mostly on Sinai Desert, Conquest. It works with bot mod **v0.4** (game with the December 2026 update) and **v0.3** (game before it).
 
 ## What it does
 
 - Unlimited reserve ammo, or grenades and gadgets that refill on a timer
 - More tanks, planes and horses on Sinai Desert (Conquest)
 - More elite kits, elite classes in the deploy screen, optional x2 elite armor
-- Faster respawn, shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
+- New class: Juggernaut (off at first; its name shows only in the Russian game)
+- Respawn speed x3, x5 or x10, for you and the bots alike
+- Shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Short victory scene: the next match starts about 25 seconds sooner
-- Weapon settings: magazine, rate of fire, reload, recoil, spread and more
+- Weapon settings: magazine, rate of fire, reload, recoil, spread, two fire modes for every gun and more
+- Weather for the whole match: sun, overcast, rain, fog or storm
 - Own settings for each map and mode
-- Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included)
+- Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included, and work only with bot mod v0.3)
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
 
-Newer options (short victory scene in its final form, weather choice, fire mode, overheat, Infiltrator artillery, most bot behaviour settings) have not been tested in game yet.
+Not tested in game yet: respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
 
 ## Read this first
 
 - **Offline only.** Do not use it in official online matches, your account can be banned. Press "Remove mod" before you play online.
 - **The game and the bot mod are not included.** This is only an add-on.
-- The bot mod is not ours. On the test computer, Windows Defender flagged its `dinput8.dll` as a trojan (`Trojan:Win32/Ravartar!rfn`). We could not find out whether it is a false alarm. Installing it is your own decision.
+- The bot mod is not ours. On the test computer, Windows Defender flagged the `dinput8.dll` of v0.3 as a trojan (`Trojan:Win32/Ravartar!rfn`). It did not flag the one of v0.4 on 14 December 2026, but that does not prove it is safe. We could not find out whether it is a false alarm. Installing it is your own decision.
 - The bot mod keeps your EA email and password as plain text in `config.txt` in the game folder. Never send that file or your game folder to anyone. Use a separate password and turn on two-step verification.
 
 ## What you need
 
-1. **Battlefield 1** for PC. Tested only on the Steam version from before the December 2026 update; the bot mod may not work after it.
-2. **The offline bot mod BF1BOT 3779779 PRE-ALPHA v0.3**, installed and already working (the game folder has `BF1OFFLINE.exe`).
+1. **Battlefield 1** for PC. Tested only on the Steam version.
+2. **The offline bot mod**, installed and already working. One of two versions:
+   - **v0.4** (BF1BOT 5161504 Alpha, the game folder has `bf1_no_drm.exe`): needs the game **with** the December 2026 update
+   - **v0.3** (BF1BOT 3779779 PRE-ALPHA, the game folder has `BF1OFFLINE.exe`): needs the game **before** that update. Do not let Steam update it: Properties > Updates > only when I launch it
+
+   The menu sees which version you have. If both are there, it starts v0.4.
 3. **Frosty Mod Manager 1.0.6.3** from the [official releases page](https://github.com/CadeEvs/FrostyToolsuite/releases). Just unpack it. Do not press "Launch" inside it.
 4. **BF1-Bots-Extra.zip** from this page.
 5. Windows administrator rights (asked when installing and removing).
@@ -43,12 +50,12 @@ Newer options (short victory scene in its final form, weather choice, fire mode,
 3. Extract it into a simple folder, for example `C:\BF1-Extra`.
 4. Double-click **START.bat**. A settings window opens.
 5. Choose the language (top right) and tick what you want. If a folder field is empty, press **...** and pick the game folder or the Frosty folder.
-6. Press **Install**, click **Yes** in the Windows prompt and wait for **DONE**. The first time can take several minutes.
+6. Press **Install**, click **Yes** in the Windows prompt and wait for **DONE**. The first time, and the first time after a game update, takes a couple of minutes; later it is much faster.
 7. Press **PLAY**. Always start the game with this button.
 
 Set the number of bots in the bot mod's settings, or type in the game chat: `!setbot 64`
 
-After changing a tick, close the game and press **Install** again.
+After changing a tick, close the game and press **Install** again. Respawn speed, score and weather need no Install, just press **PLAY**. After a game update always press **Install** again.
 
 ## How to update
 
