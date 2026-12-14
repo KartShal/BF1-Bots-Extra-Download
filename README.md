@@ -14,9 +14,11 @@ This is a test release: tried on one computer, mostly on Sinai Desert, Conquest.
 - Faster respawn, higher score limit (x2 / x3 / x5)
 - Weapon settings: magazine, rate of fire, reload, recoil, spread and more
 - Own settings for each map and mode
+- Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included)
+- A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
 
-Newer options (weather choice, fire mode, overheat, Infiltrator artillery) have not been tested in game yet.
+Newer options (weather choice, fire mode, overheat, Infiltrator artillery, most bot behaviour settings) have not been tested in game yet.
 
 ## Read this first
 
@@ -46,6 +48,12 @@ Newer options (weather choice, fire mode, overheat, Infiltrator artillery) have 
 Set the number of bots in the bot mod's settings, or type in the game chat: `!setbot 64`
 
 After changing a tick, close the game and press **Install** again.
+
+## How to update
+
+1. Close the game and the settings window.
+2. Download the new `BF1-Bots-Extra.zip` and extract it over the old folder. Your choices stay.
+3. Open **START.bat** and press **Install** again.
 
 ## How to remove
 
