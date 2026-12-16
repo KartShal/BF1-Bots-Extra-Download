@@ -39,9 +39,10 @@ Not tested in game yet: respawn x5 and x10, weather choice, overheat, Infiltrato
    - **v0.3** (BF1BOT 3779779 PRE-ALPHA, the game folder has `BF1OFFLINE.exe`): needs the game **before** that update. Do not let Steam update it: Properties > Updates > only when I launch it
 
    The menu sees which version you have. If both are there, it starts v0.4.
-3. **Frosty Mod Manager 1.0.6.3** from the [official releases page](https://github.com/CadeEvs/FrostyToolsuite/releases). Just unpack it. Do not press "Launch" inside it.
-4. **BF1-Bots-Extra.zip** from this page.
-5. Windows administrator rights (asked when installing and removing).
+3. **BF1-Bots-Extra.zip** from this page.
+4. Windows administrator rights (asked when installing and removing).
+
+You do not need to download Frosty Mod Manager: since v1.8 the files the installer needs are inside the zip.
 
 ## How to install
 
@@ -49,7 +50,7 @@ Not tested in game yet: respawn x5 and x10, weather choice, overheat, Infiltrato
 2. Right-click the zip, choose **Properties**, tick **Unblock** if you see it, press **OK**.
 3. Extract it into a simple folder, for example `C:\BF1-Extra`.
 4. Double-click **START.bat**. A settings window opens.
-5. Choose the language (top right) and tick what you want. If a folder field is empty, press **...** and pick the game folder or the Frosty folder.
+5. Choose the language (top right) and tick what you want. If the game folder is empty, press **...** and pick it.
 6. Press **Install**, click **Yes** in the Windows prompt and wait for **DONE**. The first time, and the first time after a game update, takes a couple of minutes; later it is much faster.
 7. Press **PLAY**. Always start the game with this button.
 
@@ -78,3 +79,5 @@ More details about every option are in `README_EN.txt` and `README_ES.txt` insid
 ## Credits
 
 Made by KartShal together with [Claude](https://claude.com/claude-code), an AI by Anthropic. In-game testing by KartShal.
+
+The zip includes 11 unchanged files of [Frosty Toolsuite](https://github.com/CadeEvs/FrostyToolsuite) 1.0.6.3 by CadeEvs and contributors, under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
