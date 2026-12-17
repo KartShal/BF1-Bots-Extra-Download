@@ -16,13 +16,14 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Short victory scene: the next match starts about 25 seconds sooner
 - Weapon settings: magazine, rate of fire, reload, recoil, spread, two fire modes for every gun and more
+- Vehicle settings: health, speed, weapons, abilities and plane handling
 - Weather for the whole match: sun, overcast, rain, fog or storm
 - Own settings for each map and mode
 - Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included, and work only with bot mod v0.3)
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
 
-Not tested in game yet: respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
+Not tested in game yet: vehicle settings, respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
 
 ## Read this first
 
@@ -75,6 +76,10 @@ Press **Remove mod** in the window, or run `UNINSTALL.bat`. Do not delete the `M
 - To report a problem, [open an issue](https://github.com/KartShal/BF1-Bots-Extra-Download/issues): map, mode, what was ticked, when it broke. **Never attach `config.txt`.**
 
 More details about every option are in `README_EN.txt` and `README_ES.txt` inside the zip.
+
+## Source code
+
+All of the project (tools, notes, history) is open: **[BF1-Bots-Extra-Source](https://github.com/KartShal/BF1-Bots-Extra-Source)**. Our own code is under the MIT license. Fork it and continue it in your own way, no need to ask.
 
 ## Credits
 
