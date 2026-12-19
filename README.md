@@ -11,7 +11,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Unlimited reserve ammo, or grenades and gadgets that refill on a timer
 - More tanks, planes and horses on Sinai Desert (Conquest)
 - More elite kits, elite classes in the deploy screen, optional x2 elite armor
-- New class: Juggernaut (off at first; its name shows only in the Russian game)
+- New class: Juggernaut (off at first; its name shows only in the Russian game). New in v2.1: it can take the main weapons of the other elite classes (not tried in game yet)
 - Respawn speed x3, x5 or x10, for you and the bots alike
 - Shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Short victory scene: the next match starts about 25 seconds sooner
