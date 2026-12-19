@@ -19,15 +19,17 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Vehicle settings: health, speed, weapons, abilities and plane handling
 - Weather for the whole match: sun, overcast, rain, fog or storm
 - Own settings for each map and mode
-- Elite bots and bot behaviour settings (both need the community AI patch `bf1_bot-Optimize` v0.5.21, not included, and work only with bot mod v0.3)
+- **Smarter bots and elite bots** on v0.4 with the community AI patch (not included, [install steps below](#smarter-bots-and-elite-bots-v04)), with its settings in our menu
+- **Play with friends** (v0.4): one of you hosts, the others join by address. New, not tried in a real match yet
+- On v0.3: elite bots and bot behaviour settings with the AI patch v0.5.21
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
 
-Not tested in game yet: vehicle settings, respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
+Not tested in game yet: playing with friends, most settings of the v0.4 AI patch one by one, vehicle settings, respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
 
 ## Read this first
 
-- **Offline only.** Do not use it in official online matches, your account can be banned. Press "Remove mod" before you play online.
+- **Bots alone or with friends by a direct address. Never on official EA servers**, your account can be banned. Press "Remove mod" before you play there.
 - **The game and the bot mod are not included.** This is only an add-on.
 - The bot mod is not ours. On the test computer, Windows Defender flagged the `dinput8.dll` of v0.3 as a trojan (`Trojan:Win32/Ravartar!rfn`). It did not flag the one of v0.4 on 14 December 2026, but that does not prove it is safe. We could not find out whether it is a false alarm. Installing it is your own decision.
 - The bot mod keeps your EA email and password as plain text in `config.txt` in the game folder. Never send that file or your game folder to anyone. Use a separate password and turn on two-step verification.
@@ -55,9 +57,31 @@ You do not need to download Frosty Mod Manager: since v1.8 the files the install
 6. Press **Install**, click **Yes** in the Windows prompt and wait for **DONE**. The first time, and the first time after a game update, takes a couple of minutes; later it is much faster.
 7. Press **PLAY**. Always start the game with this button.
 
-Set the number of bots in the bot mod's settings, or type in the game chat: `!setbot 64`
+Set the number of bots in the bot mod's settings (or, with the AI patch, in "AI patch settings"), or type in the game chat: `!setbot 64`
 
 After changing a tick, close the game and press **Install** again. Respawn speed, score and weather need no Install, just press **PLAY**. After a game update always press **Install** again.
+
+## Smarter bots and elite bots (v0.4)
+
+This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). It is not ours. Install version 0.7.9, the one tested with this add-on.
+
+1. Close the game. Download `BF1BOT-AI-Patch-v0.7.9-win-x64.zip` from [the patch's release page](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases/tag/v0.7.9).
+2. Extract the whole zip into a new folder in **Downloads** or on the **Desktop**.
+3. Double-click `一键安装.bat` ("one-click install"). Its window is in Chinese. It normally runs by itself; if it asks something, press Enter. If it says it has no permission, right-click the file and choose **Run as administrator**. Close the patch's console if it opens.
+4. Open our **START.bat**. The tick **AI patch for bots** is now shown and on.
+5. Press **AI patch settings...** at the top: number of bots, elite bots (classes, how many per team), accuracy, medics and support, damage, bans, vehicles, behaviour. Press **Save**, then **PLAY**.
+
+Elite bots use the kits of the map, no extra mods are needed. To remove the patch, run its `一键卸载还原.bat`. The patch has no bot speech. At every save it keeps a copy of its settings, with your EA email and password, in its folder: do not share that folder.
+
+## Play with friends (v0.4)
+
+New in v2.0, **not tried in a real match yet**. No server is set up, the bot mod does it itself.
+
+- Every player needs their own bought Battlefield 1 of the same version, the bot mod v0.4 and this add-on with the same ticks, weapon and vehicle settings (the window shows the name of the mod set, it must match).
+- Host: **Play with friends...** at the bottom of the menu, copy your address, **Start as host**, enter a map as usual.
+- Friend: **Play with friends...**, type the address, **Connect**, after the host is in the map.
+- Use your home network or a virtual one (Radmin VPN, ZeroTier, Tailscale). Do not open a port on your router: the bot mod is a closed program that Windows Defender has flagged.
+- The AI patch does not work in this mode.
 
 ## How to update
 
