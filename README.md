@@ -11,7 +11,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Unlimited reserve ammo, or grenades and gadgets that refill on a timer
 - More tanks, planes and horses on Sinai Desert (Conquest)
 - More elite kits, elite classes in the deploy screen, optional x2 elite armor
-- New class: Juggernaut (off at first; its name shows only in the Russian game). New in v2.1: it can take the main weapons of the other elite classes (not tried in game yet)
+- New class: Juggernaut (off at first; its name shows only in the Russian game). It can take the weapons of the elite classes, two gadgets of your choice, melee weapons and perks
 - Respawn speed x3, x5 or x10, for you and the bots alike
 - Shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Short victory scene: the next match starts about 25 seconds sooner
@@ -25,7 +25,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
 
-Not tested in game yet: playing with friends, most settings of the v0.4 AI patch one by one, vehicle settings, respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: Juggernaut, grenade and gadget cooldown, the custom C96.
+Not tested in game yet: playing with friends, most settings of the v0.4 AI patch one by one, vehicle settings, respawn x5 and x10, weather choice, overheat, Infiltrator artillery, short victory scene in its final form, most bot behaviour settings. Not tested on bot mod v0.4 yet: grenade and gadget cooldown, the custom C96.
 
 ## Read this first
 
