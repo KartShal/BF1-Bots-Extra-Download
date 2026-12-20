@@ -66,7 +66,7 @@ After changing a tick, close the game and press **Install** again. Respawn speed
 This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). It is not ours. Each bot mod needs its own patch version:
 
 - bot mod **v0.4**: patch **0.7.9**
-- bot mod **v0.5**: patch **0.8.0**. On 20 December 2026 it is only in the patch's source code, not released yet. We tried a build from that source: the game, our mods and the settings window worked. Wait for its official release; 0.7.9 does not work with v0.5.
+- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5). On 20 December 2026 the author has it only in the source code, not released. **For testing**, [our v2.3 release](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.3) has a build of it made by us, unchanged, from the author's commit [`80823cd`](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/commit/80823cd9426ade5cafc759bd20028dcb4d3467d9) (`BF1BOT-AI-Patch-v0.8.0-win-x64-development.zip`, with the patch's MIT license and a checksum). **It is not official.** Tested on one computer only: the game, our mods and the settings window worked; we do not know how it works on other computers, please tell us in the Issues (not the patch's author). Use the author's own 0.8.0 as soon as it is released.
 
 1. Close the game. Download `BF1BOT-AI-Patch-v<version>-win-x64.zip` of the right version from [the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases).
 2. Extract the whole zip into a new folder in **Downloads** or on the **Desktop**.
