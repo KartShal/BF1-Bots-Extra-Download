@@ -21,6 +21,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Own settings for each map and mode
 - **Smarter bots and elite bots** on v0.4 and v0.5 with the community AI patch (not included, [install steps below](#smarter-bots-and-elite-bots-v04-and-v05)), with its settings in our menu
 - **Play with friends** (v0.4 and v0.5): one of you hosts, the others join by address. Tried with two players on v0.4
+- **Dedicated server** (v0.5 with AI patch 0.8.0): the bots run in a separate program with no window, so your game does not slow down. [Steps below](#dedicated-server-v05-with-ai-patch-080)
 - On v0.3: elite bots and bot behaviour settings with the AI patch v0.5.21
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
@@ -66,7 +67,7 @@ After changing a tick, close the game and press **Install** again. Respawn speed
 This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). It is not ours. Each bot mod needs its own patch version:
 
 - bot mod **v0.4**: patch **0.7.9**
-- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5). On 20 December 2026 the author has it only in the source code, not released. **For testing**, [our v2.3 release](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.3) has a build of it made by us, unchanged, from the author's commit [`80823cd`](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/commit/80823cd9426ade5cafc759bd20028dcb4d3467d9) (`BF1BOT-AI-Patch-v0.8.0-win-x64-development.zip`, with the patch's MIT license and a checksum). **It is not official.** Tested on one computer only: the game, our mods and the settings window worked; we do not know how it works on other computers, please tell us in the Issues (not the patch's author). Use the author's own 0.8.0 as soon as it is released.
+- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5). On 20 December 2026 the author has it only in the source code, not released. **For testing**, [our latest release](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/latest) has a build of it made by us, unchanged, from the author's commit [`80823cd`](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/commit/80823cd9426ade5cafc759bd20028dcb4d3467d9) (`BF1BOT-AI-Patch-v0.8.0-win-x64-development.zip`, with the patch's MIT license and a checksum). **It is not official.** Tested on one computer only: the game, our mods and the settings window worked; we do not know how it works on other computers, please tell us in the Issues (not the patch's author). Use the author's own 0.8.0 as soon as it is released. The same release has `BF1BOT-AI-Patch-v0.8.0-console-RU-EN.zip`: the patch's console in English and Russian (install the patch from its own zip, then open `CONSOLE.bat` from the console zip's folder).
 
 1. Close the game. Download `BF1BOT-AI-Patch-v<version>-win-x64.zip` of the right version from [the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases).
 2. Extract the whole zip into a new folder in **Downloads** or on the **Desktop**.
@@ -86,6 +87,15 @@ Tried with two players on v0.4 over Tailscale; not yet on v0.5. No server is set
 - Use your home network or a virtual one (Radmin VPN, ZeroTier, Tailscale). Do not open a port on your router: the bot mod is a closed program that Windows Defender has flagged.
 - The AI patch does not work in this mode.
 - If your friend sees a black screen and a long loading, the host opens **Play with friends...**: the menu shows whether Windows Firewall blocks the game and gives the fix commands.
+
+## Dedicated server (v0.5 with AI patch 0.8.0)
+
+Tried on one computer: the server starts and you can join it from the same computer. Not tested yet: friends on the dedicated server, and whether every mod of this add-on is on the server.
+
+- Install the AI patch 0.8.0 (see above), open **Play with friends...**: the card **Dedicated server** is shown.
+- Press **Start server** (it takes up to a minute), then **Join my own server**. Friends press **Connect** with your address as usual.
+- **Server panel** opens the server's page in the browser (http://127.0.0.1:10721).
+- Start the server from our menu, not from the patch's console: there, patch 0.8.0 refuses its own client when mods are on ("Please launch the game from your distribution platform" and EA App opens). Our menu works around it.
 
 ## How to update
 
