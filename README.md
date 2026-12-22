@@ -4,7 +4,7 @@ A free add-on for the **Battlefield 1 offline bot mod**. It adds a settings wind
 
 **[Download BF1-Bots-Extra.zip](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/latest)** (open "Assets" and click the zip, not "Source code")
 
-This is a test release: tried on two computers, mostly on Sinai Desert, Conquest. It works with bot mod **v0.5** and **v0.4** (game with the December 2026 update) and **v0.3** (game before it).
+This is a test release: tried on two computers, mostly on Sinai Desert, Conquest. It works with bot mod **v0.5.1**, **v0.5** and **v0.4** (game with the December 2026 update) and **v0.3** (game before it).
 
 ## What it does
 
@@ -21,7 +21,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Own settings for each map and mode
 - **Smarter bots and elite bots** on v0.4 and v0.5 with the community AI patch (not included, [install steps below](#smarter-bots-and-elite-bots-v04-and-v05)), with its settings in our menu
 - **Play with friends** (v0.4 and v0.5): one of you hosts, the others join by address. Tried with two players on v0.4
-- **Dedicated server** (v0.5 with AI patch 0.8.0): the bots run in a separate program with no window, so your game does not slow down. [Steps below](#dedicated-server-v05-with-ai-patch-080)
+- **Dedicated server** (v0.5 with AI patch 0.8.0, v0.5.1 with 0.8.1): the bots run in a separate program with no window, so your game does not slow down. [Steps below](#dedicated-server-v05-and-v051)
 - On v0.3: elite bots and bot behaviour settings with the AI patch v0.5.21
 - A menu window that fits your screen; drag its edges to resize it
 - Menu languages: English, Russian, Spanish
@@ -39,7 +39,7 @@ Not tested in game yet: playing with friends on v0.5, most settings of the v0.4 
 
 1. **Battlefield 1** for PC. Tested only on the Steam version.
 2. **The offline bot mod**, installed and already working. One of these versions:
-   - **v0.5** or **v0.4** (BF1BOT 5161504 Alpha, the game folder has `bf1_no_drm.exe`): need the game **with** the December 2026 update. v0.5 only changes the bot mod's `dinput8.dll`; its saves do not carry over from v0.4
+   - **v0.5.1**, **v0.5** or **v0.4** (BF1BOT 5161504 Alpha, the game folder has `bf1_no_drm.exe`): need the game **with** the December 2026 update. v0.5 and v0.5.1 only change the bot mod's `dinput8.dll`; saves of v0.4 do not carry over to v0.5, saves of v0.5 are kept in v0.5.1
    - **v0.3** (BF1BOT 3779779 PRE-ALPHA, the game folder has `BF1OFFLINE.exe`): needs the game **before** that update. Do not let Steam update it: Properties > Updates > only when I launch it
 
    The menu sees which version you have. If both are there, it starts v0.5/v0.4.
@@ -67,15 +67,20 @@ After changing a tick, close the game and press **Install** again. Respawn speed
 This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). It is not ours. Each bot mod needs its own patch version:
 
 - bot mod **v0.4**: patch **0.7.9**
-- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5). On 20 December 2026 the author has it only in the source code, not released. **For testing**, [our latest release](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/latest) has a build of it made by us, unchanged, from the author's commit [`80823cd`](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/commit/80823cd9426ade5cafc759bd20028dcb4d3467d9) (`BF1BOT-AI-Patch-v0.8.0-win-x64-development.zip`, with the patch's MIT license and a checksum). **It is not official.** Tested on one computer only: the game, our mods and the settings window worked; we do not know how it works on other computers, please tell us in the Issues (not the patch's author). Use the author's own 0.8.0 as soon as it is released. The same release has `BF1BOT-AI-Patch-v0.8.0-console-RU-EN.zip`: the patch's console in English and Russian (install the patch from its own zip, then open `CONSOLE.bat` from the console zip's folder).
+- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5)
+- bot mod **v0.5.1**: patch **0.8.1** (0.8.0 does not know v0.5.1)
 
-1. Close the game. Download `BF1BOT-AI-Patch-v<version>-win-x64.zip` of the right version from [the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases).
+On 22 December 2026 the author's releases page had only 0.7.9. **Test builds** of the other two, with the patch's MIT license and checksums, are on our pages: 0.8.1 in [v2.5](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.5), 0.8.0 in [v2.4](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.4). **They are not official.** We built 0.8.0 ourselves from the author's source. 0.8.1 is a development build that we did not make: its source is not published; we compared its files with 0.8.0 and found only the support of v0.5.1 and repairs. Tried on one or two computers only: the bots, elite bots and our mods work. Please tell us in the Issues how it works for you (not the patch's author), and use the author's own release as soon as there is one. Next to each build is `BF1BOT-AI-Patch-v<version>-console-RU-EN.zip`: the patch's console in English and Russian (install the patch from its own zip, then open `CONSOLE.bat` from the console zip's folder).
+
+**If you had our 0.8.0 and install 0.8.1:** first rename `dinput8.dll` to `dinput8.dll.old` in the folders `BF1BOT_Alpha_Solo`, `BF1BOT_Alpha_Server` and `BF1BOT_Alpha_Client` inside the game folder (those you have), otherwise 0.8.1 stops with an error. Do not rename the `dinput8.dll` in the game folder itself: that one is the bot mod.
+
+1. Close the game. Download the patch of the right version: 0.7.9 from [the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases), 0.8.1 (`BF1BOT-AI-Patch-v0.8.1-win-x64-development.zip`) or 0.8.0 from our pages above.
 2. Extract the whole zip into a new folder in **Downloads** or on the **Desktop**.
 3. Double-click `一键安装.bat` ("one-click install"). Its window is in Chinese. It normally runs by itself; if it asks something, press Enter. If it says it has no permission, right-click the file and choose **Run as administrator**. Close the patch's console if it opens.
-4. Open our **START.bat**. The tick **AI patch for bots** is now shown and on.
+4. Open our **START.bat**. The tick **AI patch for bots** is now shown and on. **Not shown?** Then the patch is not installed in this game folder: its version does not match the bot mod, `一键安装.bat` was not run or stopped with an error, the antivirus removed a file from `BF1BOT_Alpha_Solo`, or the menu points to another game folder.
 5. Press **AI patch settings...** at the top: number of bots, elite bots (classes, how many per team), with patch 0.8.0 elite classes for you too, accuracy, medics and support, damage, bans, vehicles, behaviour. Settings the patch does not support for your bot mod are grey. If the window asks for the patch folder, pick the one you ran `一键安装.bat` from. Press **Save**, then **PLAY**.
 
-Elite bots use the kits of the map, no extra mods are needed. To remove the patch, run its `一键卸载还原.bat`. The patch has no bot speech. At every save it keeps a copy of its settings, with your EA email and password, in its folder: do not share that folder.
+Elite bots use the kits of the map, no extra mods are needed. Known problem of patch 0.8.1: after leaving a match to the main menu the next match can have no bots; restart the game before the next match. To remove the patch, run its `一键卸载还原.bat`. The patch has no bot speech. At every save it keeps a copy of its settings, with your EA email and password, in its folder: do not share that folder.
 
 ## Play with friends (v0.4 and v0.5)
 
@@ -88,11 +93,12 @@ Tried with two players on v0.4 over Tailscale; not yet on v0.5. No server is set
 - The AI patch does not work in this mode.
 - If your friend sees a black screen and a long loading, the host opens **Play with friends...**: the menu shows whether Windows Firewall blocks the game and gives the fix commands.
 
-## Dedicated server (v0.5 with AI patch 0.8.0)
+## Dedicated server (v0.5 and v0.5.1)
 
 Tried on one computer: the server starts and you can join it from the same computer. Not tested yet: friends on the dedicated server, and whether every mod of this add-on is on the server.
 
-- Install the AI patch 0.8.0 (see above), open **Play with friends...**: the card **Dedicated server** is shown.
+- Not tried yet with v0.5.1 and patch 0.8.1.
+- Install the AI patch for your bot mod (see above), open **Play with friends...**: the card **Dedicated server** is shown.
 - Press **Start server** (it takes up to a minute), then **Join my own server**. Friends press **Connect** with your address as usual.
 - **Server panel** opens the server's page in the browser (http://127.0.0.1:10721).
 - Start the server from our menu, not from the patch's console: there, patch 0.8.0 refuses its own client when mods are on ("Please launch the game from your distribution platform" and EA App opens). Our menu works around it.
