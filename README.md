@@ -11,7 +11,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Unlimited reserve ammo, or grenades and gadgets that refill on a timer
 - More tanks, planes and horses on Sinai Desert (Conquest)
 - More elite kits, elite classes in the deploy screen, optional x2 elite armor
-- New class: Juggernaut (off at first; its name shows only in the Russian game). It can take the weapons of the elite classes, two gadgets of your choice, melee weapons and perks
+- New class: Juggernaut (off at first; its name shows only in the Russian game). It can take the weapons of the elite classes, two gadgets of your choice, melee weapons and perks. Enemy bots can come as the Juggernaut too
 - Respawn speed x3, x5 or x10, for you and the bots alike
 - Shorter or longer matches (score x0.5 / x2 / x3 / x5 or your own number)
 - Short victory scene: the next match starts about 25 seconds sooner
@@ -19,7 +19,7 @@ This is a test release: tried on two computers, mostly on Sinai Desert, Conquest
 - Vehicle settings: health, speed, weapons, abilities and plane handling
 - Weather for the whole match: sun, overcast, rain, fog or storm
 - Own settings for each map and mode
-- **Smarter bots and elite bots** on v0.4 and v0.5 with the community AI patch (not included, [install steps below](#smarter-bots-and-elite-bots-v04-and-v05)), with its settings in our menu
+- **Smarter bots and elite bots** on v0.4 and v0.5 with the community AI patch (inside the zip since v2.6, [install steps below](#smarter-bots-and-elite-bots-v04-and-v05)), with its settings in our menu
 - **Play with friends** (v0.4 and v0.5): one of you hosts, the others join by address. Tried with two players on v0.4
 - **Dedicated server** (v0.5 with AI patch 0.8.0, v0.5.1 with 0.8.1): the bots run in a separate program with no window, so your game does not slow down. [Steps below](#dedicated-server-v05-and-v051)
 - On v0.3: elite bots and bot behaviour settings with the AI patch v0.5.21
@@ -64,23 +64,17 @@ After changing a tick, close the game and press **Install** again. Respawn speed
 
 ## Smarter bots and elite bots (v0.4 and v0.5)
 
-This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). It is not ours. Each bot mod needs its own patch version:
+This needs the community patch [BF1BOT AI Patch](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize) by moom1zzziii-glitch (MIT license). Since v2.6 it is **inside our zip**: development build 0.8.1 changed by us, so that bots can come as our Juggernaut and elite bots have their own icon and give elite points. **It is not official.** Please report problems in our Issues, not to the patch's author.
 
-- bot mod **v0.4**: patch **0.7.9**
-- bot mod **v0.5**: patch **0.8.0** (0.7.9 does not work with v0.5)
-- bot mod **v0.5.1**: patch **0.8.1** (0.8.0 does not know v0.5.1)
+Tried in game on one computer with bot mod **v0.5.1**. We have not tried this build with v0.4 and v0.5. What worked with them before: patch **0.7.9** with v0.4 ([the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases)), patch **0.8.0** with v0.5 (our page of [v2.4](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.4)). Unpack those into Downloads and run `一键安装.bat`.
 
-On 22 December 2026 the author's releases page had only 0.7.9. **Test builds** of the other two, with the patch's MIT license and checksums, are on our pages: 0.8.1 in [v2.5](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.5), 0.8.0 in [v2.4](https://github.com/KartShal/BF1-Bots-Extra-Download/releases/tag/v2.4). **They are not official.** We built 0.8.0 ourselves from the author's source. 0.8.1 is a development build that we did not make: its source is not published; we compared its files with 0.8.0 and found only the support of v0.5.1 and repairs. Tried on one or two computers only: the bots, elite bots and our mods work. Please tell us in the Issues how it works for you (not the patch's author), and use the author's own release as soon as there is one. Next to each build is `BF1BOT-AI-Patch-v<version>-console-RU-EN.zip`: the patch's console in English and Russian (install the patch from its own zip, then open `CONSOLE.bat` from the console zip's folder).
+1. The bot mod must be in the game already. Close the game and open **START.bat**.
+2. Press **Install the AI patch** in the Match card, confirm, click **Yes** in the Windows prompt. An older build of the patch is replaced, your settings are kept. No button? Then this build is already in the game.
+3. Press **AI patch settings...** at the top: number of bots, elite bots (classes, how many per team), Juggernaut bots, elite classes for you too, accuracy, medics and support, damage, bans, vehicles, behaviour. Settings the patch does not support for your bot mod are grey. Press **Save**, then **PLAY**.
 
-**If you had our 0.8.0 and install 0.8.1:** first rename `dinput8.dll` to `dinput8.dll.old` in the folders `BF1BOT_Alpha_Solo`, `BF1BOT_Alpha_Server` and `BF1BOT_Alpha_Client` inside the game folder (those you have), otherwise 0.8.1 stops with an error. Do not rename the `dinput8.dll` in the game folder itself: that one is the bot mod.
+**Juggernaut bots:** tick **Juggernaut class** in the main window and press **Install**. At first one at a time, enemy team only; change it in the card "Juggernaut bots" of the AI patch settings. "Elite bots on" must be on.
 
-1. Close the game. Download the patch of the right version: 0.7.9 from [the patch's releases](https://github.com/moom1zzziii-glitch/bf1_bot-Optimize/releases), 0.8.1 (`BF1BOT-AI-Patch-v0.8.1-win-x64-development.zip`) or 0.8.0 from our pages above.
-2. Extract the whole zip into a new folder in **Downloads** or on the **Desktop**.
-3. Double-click `一键安装.bat` ("one-click install"). Its window is in Chinese. It normally runs by itself; if it asks something, press Enter. If it says it has no permission, right-click the file and choose **Run as administrator**. Close the patch's console if it opens.
-4. Open our **START.bat**. The tick **AI patch for bots** is now shown and on. **Not shown?** Then the patch is not installed in this game folder: its version does not match the bot mod, `一键安装.bat` was not run or stopped with an error, the antivirus removed a file from `BF1BOT_Alpha_Solo`, or the menu points to another game folder.
-5. Press **AI patch settings...** at the top: number of bots, elite bots (classes, how many per team), with patch 0.8.0 elite classes for you too, accuracy, medics and support, damage, bans, vehicles, behaviour. Settings the patch does not support for your bot mod are grey. If the window asks for the patch folder, pick the one you ran `一键安装.bat` from. Press **Save**, then **PLAY**.
-
-Elite bots use the kits of the map, no extra mods are needed. Known problem of patch 0.8.1: after leaving a match to the main menu the next match can have no bots; restart the game before the next match. To remove the patch, run its `一键卸载还原.bat`. The patch has no bot speech. At every save it keeps a copy of its settings, with your EA email and password, in its folder: do not share that folder.
+Elite bots use the kits of the map, no extra mods are needed. Known problem of patch 0.8.1: after leaving a match to the main menu the next match can have no bots; restart the game before the next match. To remove the patch, run `files\aipatch\一键卸载还原.bat`. Do not use the patch's own update (`一键检查更新.bat`): it installs the official build, without the Juggernaut. The patch has no bot speech. At every save it keeps a copy of its settings, with your EA email and password, in its folder: do not share that folder.
 
 ## Play with friends (v0.4 and v0.5)
 
